@@ -198,7 +198,7 @@ export class SteamApiManager {
                 } catch (error: unknown) {
                     // Remember that time that a demo for a game not out yet had its own store page and also  
                     // had achievements but the player data for said achievements returned an empty set?
-                    this.clientRef.logger.stm(`Failed to retrieve data for ${userSummary.nickname} (${userId}) in ${currentGame.name} (${currentGame.id})`);
+                    // this.clientRef.logger.stm(`Failed to retrieve data for ${userSummary.nickname} (${userId}) in ${currentGame.name} (${currentGame.id})`);
                 }
             }
         } catch (error: unknown) {
