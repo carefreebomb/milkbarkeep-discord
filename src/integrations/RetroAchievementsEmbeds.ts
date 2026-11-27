@@ -26,7 +26,7 @@ export class RetroAchievementsEmbeds {
         for (let i = 0; i < userPointsList.length; i++) {
             output += `${i + 1}. [${userPointsList[i].username}]` +
                 `(${profileURL}${userPointsList[i].username}): ` +
-                `${userPointsList[i].points}\n`;
+                `${userPointsList[i].points.toLocaleString("en-US")}\n`;
         }
         return output;
     }
